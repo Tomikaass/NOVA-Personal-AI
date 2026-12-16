@@ -1,0 +1,7 @@
+requests>=2.31
+PySide6>=6.7
+edge-tts>=6.1
+pygame>=2.5
+SpeechRecognition>=3.10
+youtube-transcript-api>=0.6
+spylls>=0.1

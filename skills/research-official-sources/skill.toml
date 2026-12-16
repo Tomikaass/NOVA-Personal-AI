@@ -1,0 +1,16 @@
+[skill]
+name = "research-official-sources"
+version = "0.1.0"
+description = "Search for official sources, verify their provenance, and return an evidence-based research brief."
+author = "NOVA"
+tags = ["research", "web-search", "source-verification", "documentation"]
+required_capabilities = ["network:fetch"]
+user_invocable = true
+disable_model_invocation = false
+
+[[skill.steps]]
+tool_name = "web_search"
+arguments_template = '{"query": "{query}"}'
+output_key = "search_results"
+
+[executed on device: Ghost (6245e3ff-aa00-4605-a440-e3e045ffcaa6)]

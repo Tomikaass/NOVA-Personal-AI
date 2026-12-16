@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "client": "NOVA",
+  "transport": "stdio",
+  "servers": {
+    "sculta": {
+      "enabled": false,
+      "command": "node",
+      "args": [
+        "<path-to-sculta-mcp.mjs>"
+      ],
+      "cwd": "integrations/staging/sculta",
+      "env": {},
+      "allowed_tools": [
+        "eval",
+        "inspect",
+        "tx",
+        "export"
+      ],
+      "timeout_seconds": 120,
+      "confirmation_required_for": [
+        "eval",
+        "tx",
+        "export"
+      ]
+    },
+    "ohmygame": {
+      "enabled": false,
+      "command": "node",
+      "args": [
+        "<path-to-ohmygame-mcp-entry.mjs>"
+      ],
+      "cwd": "integrations/staging/ohmygame",
+      "env": {},
+      "allowed_tools": [
+        "list_projects",
+        "open_project",
+        "get_project",
+        "get_job",
+        "wait_job",
+        "inspect_media_models",
+        "canvas_read",
+        "project_guide",
+        "web_fetch",
+        "panel_screenshot",
+        "asset_search",
+        "list_background_removal_models"
+      ],
+      "timeout_seconds": 60,
+      "confirmation_required_for": [
+        "open_project"
+      ]
+    }
+  }
+}
